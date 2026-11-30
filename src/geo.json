@@ -1,0 +1,171 @@
+{
+ "bairros": {
+  "Centro": [
+   -29.16819,
+   -51.17994,
+   "Centro, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul, Brasil"
+  ],
+  "São Pelegrino": [
+   -29.16894,
+   -51.18922,
+   "São Pelegrino, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul, "
+  ],
+  "Lourdes": [
+   -29.16682,
+   -51.16154,
+   "Nossa Senhora de Lourdes, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, R"
+  ],
+  "Exposição": [
+   -29.17155,
+   -51.17425,
+   "Exposição, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul, Bras"
+  ],
+  "Pio X": [
+   -29.15834,
+   -51.18793,
+   "Pio X, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul, Brasil"
+  ],
+  "Rio Branco": [
+   -29.17751,
+   -51.19397,
+   "Rio Branco, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul, Bra"
+  ],
+  "Petrópolis": [
+   -29.16669,
+   -51.15587,
+   "Petrópolis, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul, Bra"
+  ],
+  "Cinquentenário": [
+   -29.1694,
+   -51.20621,
+   "Cinquentenário, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul,"
+  ],
+  "Panazzolo": [
+   -29.1807,
+   -51.17648,
+   "Panazzolo, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul, 9502"
+  ],
+  "Sanvitto": [
+   -29.17747,
+   -51.21541,
+   "Sanvitto, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul, Brasi"
+  ],
+  "Kayser": [
+   -29.18572,
+   -51.19992,
+   "Kayser, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul, Brasil"
+  ],
+  "Santa Catarina": [
+   -29.15397,
+   -51.19512,
+   "Santa Catarina, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul,"
+  ],
+  "Cidade Nova": [
+   -29.16783,
+   -51.23221,
+   "Cidade Nova, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul, 95"
+  ],
+  "Bela Vista": [
+   -29.17637,
+   -51.15132,
+   "Bela Vista, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul, 950"
+  ],
+  "Madureira": [
+   -29.15539,
+   -51.17803,
+   "Madureira, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul, Bras"
+  ],
+  "Universitário": [
+   -29.1523,
+   -51.17917,
+   "Universitário, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul, "
+  ],
+  "São Leopoldo": [
+   -29.18189,
+   -51.18625,
+   "São Leopoldo, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul, B"
+  ],
+  "Medianeira": [
+   -29.17144,
+   -51.19832,
+   "Medianeira, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul, Bra"
+  ],
+  "Jardim América": [
+   -29.15558,
+   -51.16802,
+   "Jardim América, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul,"
+  ],
+  "Desvio Rizzo": [
+   -29.19336,
+   -51.2358,
+   "Desvio Rizzo, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul, B"
+  ],
+  "Interlagos": [
+   -29.14878,
+   -51.1652,
+   "Interlagos, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul, Bra"
+  ],
+  "Fátima": [
+   -29.14127,
+   -51.17645,
+   "Nossa Senhora de Fátima, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Re"
+  ],
+  "Ana Rech": [
+   -29.11284,
+   -51.08868,
+   "Ana Rech, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Região Sul, Brasi"
+  ]
+ },
+ "enderecos": {
+  "Rua Sinimbu, 1200": [
+   -29.16858,
+   -51.16664,
+   "Rua Sinimbu, Nossa Senhora de Lourdes, Primeiro Distrito, Caxias do Sul, Rio Gra"
+  ],
+  "Rua Pinheiro Machado, 455": [
+   -29.16665,
+   -51.16835,
+   "Rua Pinheiro Machado, Centro, Primeiro Distrito, Caxias do Sul, Rio Grande do Su"
+  ],
+  "Avenida Júlio de Castilhos, 3010": [
+   -29.16747,
+   -51.16362,
+   "Avenida Júlio de Castilhos, Nossa Senhora de Lourdes, Primeiro Distrito, Caxias "
+  ],
+  "Rua Os Dezoito do Forte, 800": [
+   -29.16996,
+   -51.18698,
+   "Rua Os 18 do Forte, São Pelegrino, Primeiro Distrito, Caxias do Sul, Rio Grande "
+  ],
+  "Rua Marechal Floriano, 2100": [
+   -29.17469,
+   -51.18399,
+   "Rua Marechal Floriano, Rio Branco, Primeiro Distrito, Caxias do Sul, Rio Grande "
+  ],
+  "Rua Garibaldi, 640": [
+   -29.17225,
+   -51.18267,
+   "Rua Garibaldi, Exposição, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, R"
+  ],
+  "Rua Alfredo Chaves, 1880": [
+   -29.16878,
+   -51.17594,
+   "Rua Alfredo Chaves, Centro, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul,"
+  ],
+  "Avenida Rio Branco, 4100": [
+   -29.18219,
+   -51.20551,
+   "Avenida Rio Branco, Charqueadas, Primeiro Distrito, Caxias do Sul, Rio Grande do"
+  ],
+  "Rua Ernesto Alves, 300": [
+   -29.1638,
+   -51.17748,
+   "Rua Ernesto Alves, Centro, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, "
+  ],
+  "Rua Tronca, 1500": [
+   -29.17408,
+   -51.18406,
+   "Rua Tronca, Rio Branco, Primeiro Distrito, Caxias do Sul, Rio Grande do Sul, Reg"
+  ]
+ }
+}
