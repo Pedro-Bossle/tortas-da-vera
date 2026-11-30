@@ -1,0 +1,146 @@
+<!-- =================== SITE PÚBLICO =================== -->
+<div id="site">
+  <header class="nav" id="nav" data-scrolled="false" data-menu="false">
+    <div class="nav-shell">
+      <div class="nav-inner">
+        <a class="nav-brand" href="#topo" aria-label="Tortas da Vera, início"><img src="img/logo-redondo.png" alt="" width="40" height="40"><span>Tortas da Vera</span></a>
+        <nav class="nav-links" aria-label="Seções"><span class="nav-pill" aria-hidden="true"></span><a href="#vitrine3d" data-id="vitrine3d">Vitrine</a><a href="#catalogo" data-id="catalogo">Cardápio</a><a href="#recheios" data-id="recheios">Recheios</a><a href="#galeria" data-id="galeria">Galeria</a><a href="#sobre" data-id="sobre">A Vera</a></nav>
+        <div class="nav-actions"><a class="nav-link" id="nav-wa" href="#" target="_blank" rel="noopener">WhatsApp<span class="sr-only"> (abre em nova aba)</span></a><a class="btn btn-primary btn-sm" href="#monte">Encomendar</a>
+          <button type="button" class="burger" id="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-panel"><span></span><span></span></button></div>
+      </div>
+      <nav class="mmenu" id="menu-panel" aria-label="Seções" data-open="false"><div class="mmenu-in">
+        <a href="#vitrine3d">Vitrine</a><a href="#catalogo">Cardápio</a><a href="#recheios">Recheios e valores</a><a href="#monte">Monte sua torta</a><a href="#galeria">Galeria</a><a href="#sobre">A Vera</a><a href="#como-pedir">Como pedir</a><a class="btn btn-primary mm-cta" href="#monte">Encomendar</a>
+      </div></nav>
+      <span class="nav-progress" id="nav-progress" aria-hidden="true"></span>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section class="hero2" id="topo" aria-labelledby="hero-h">
+      <div class="wrap">
+        <div class="hero-txt">
+          <span class="kicker"><img src="img/logo-icone.png" alt="">Doceria artesanal · Cidade Nova, Caxias do Sul</span>
+          <h1 id="hero-h">Doce é fazer parte dos seus <em>melhores momentos.</em><span class="script">feito à mão pela Vera</span></h1>
+          <p class="lead">Tortas decoradas, ovos de colher e docinhos feitos sob encomenda. Monte a sua torta aqui, veja como ela fica e mande o pedido pronto para o WhatsApp da Vera.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#monte">Monte sua torta</a>
+            <a class="btn btn-ghost" href="#catalogo">Ver o cardápio</a>
+          </div>
+          <ul class="hstats" id="facts"></ul>
+        </div>
+        <div class="stage" id="stage">
+          <span class="arch-line" aria-hidden="true"></span>
+          <figure class="arch-photo"><img src="img/vera.webp" alt="A Vera na cozinha da Tortas da Vera, de dólmã branco, segurando um fouet rosa" width="1100" height="1297" fetchpriority="high"></figure>
+          <div class="spin" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#circ">feito com amor · tortas da vera · </textPath></text></svg><span class="core"><img src="img/logo-redondo.png" alt=""></span></div>
+          <a class="hcard" href="#monte" data-order="morango"><img src="img/torta-morango.webp" alt="" width="120" height="106"><span><small>Mais pedida</small><b>Torta de morango</b><em id="hero-price">a partir de R$ 130</em></span></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="track"><ul><li>Tortas decoradas</li><li>Ovos de colher</li><li>Docinhos de festa</li><li>Tortas de andar</li><li>Bolos caseiros</li><li>Cone trufado</li><li>Presentes</li></ul><ul><li>Tortas decoradas</li><li>Ovos de colher</li><li>Docinhos de festa</li><li>Tortas de andar</li><li>Bolos caseiros</li><li>Cone trufado</li><li>Presentes</li></ul></div></div>
+
+    <section class="blk vit" id="vitrine3d" aria-labelledby="vit-h">
+      <div class="wrap vit-grid">
+        <div class="blk-head vit-head"><p class="eyebrow">Vitrine</p><h2 id="vit-h">Gire e escolha a <em>sua</em></h2><p><span class="only-d">Arraste a vitrine, use as setas ou toque numa miniatura.</span><span class="only-m">Deslize para o lado para ver todas.</span> Todas saíram da cozinha da Vera.</p></div>
+        <div class="case" id="case">
+          <span class="case-glow" aria-hidden="true"></span>
+          <span class="stand" aria-hidden="true"><i></i></span>
+          <div class="ring-wrap" id="ring-wrap" role="region" aria-roledescription="carrossel" aria-label="Vitrine de tortas"><div class="ring" id="ring"></div></div>
+          <div class="v3d-nav"><button class="iconbtn" data-v3d="-1" aria-label="Anterior"></button><span class="vbar" aria-hidden="true"><i id="v3d-bar"></i></span><button class="iconbtn" data-v3d="1" aria-label="Próxima"></button></div>
+        </div>
+        <div class="vit-side">
+          <div class="vit-info" id="v3d-info" aria-live="polite"></div>
+          <div class="vit-thumbs" id="v3d-thumbs" role="group" aria-label="Escolher na vitrine"></div>
+        </div>
+        <div class="vswipe" id="vswipe" role="list" aria-label="Vitrine de tortas"></div>
+        <div class="vswipe-hint" aria-hidden="true"><span>deslize</span><i></i></div>
+        <div hidden>
+        </div>
+      </div>
+    </section>
+
+    <section class="blk alt" aria-labelledby="how-h">
+      <div class="wrap">
+        <div class="blk-head"><p class="eyebrow">Como funciona</p><h2 id="how-h">Do pedido à festa em <em>três passos</em></h2></div>
+        <ol class="how">
+          <li><h3>Monte</h3><p class="muted">Escolha produto, tamanho, sabores e decoração. A torta aparece montada na tela e o valor de referência já vem junto.</p></li>
+          <li><h3>Envie</h3><p class="muted">Toque em “Enviar pedido” e o WhatsApp abre com a mensagem pronta. É só mandar.</p></li>
+          <li><h3>Combine com a Vera</h3><p class="muted">Ela responde com o orçamento, a chave Pix do sinal e confirma a data e a entrega.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="blk white" id="catalogo" aria-labelledby="cat-h">
+      <div class="wrap">
+        <div class="blk-head"><p class="eyebrow">Cardápio</p><h2 id="cat-h">Tudo o que sai do forno da <em>Vera</em></h2><p class="muted">Valores “a partir de”. O preço final vem no orçamento, conforme sabores e decoração.</p></div>
+        <div class="chips scroll" id="cat-filtros" role="group" aria-label="Filtrar por categoria"></div>
+        <div class="grid-cat" id="cat-grid" role="list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="blk menu-sec" id="recheios" aria-labelledby="rec-h">
+      <div class="wrap">
+        <div class="blk-head"><p class="eyebrow">Cardápio 2026</p><h2 id="rec-h">Recheios e <em>valores</em></h2><p class="muted">As tortas são vendidas por kg. O valor segue a categoria do recheio.</p></div>
+        <div class="menu-cards" id="menu-cards"></div>
+      </div>
+    </section>
+
+    <section class="blk alt" id="monte" aria-labelledby="monte-h">
+      <div class="wrap">
+        <div class="blk-head"><p class="eyebrow">Monte sua torta</p><h2 id="monte-h">Monte, veja e <em>peça</em></h2><p class="muted">Nove passos rápidos. Nada é cobrado aqui: a Vera confirma tudo com você pelo WhatsApp.</p></div>
+        <div id="cfg"></div>
+      </div>
+    </section>
+
+    <section class="blk white" id="galeria" aria-labelledby="gal-h">
+      <div class="wrap">
+        <div class="blk-head"><p class="eyebrow">Galeria · @tortasdaveraa</p><h2 id="gal-h">Direto do <em>Instagram</em></h2><p class="muted">Algumas das encomendas que já foram para festas em Caxias. Toque para ampliar.</p></div>
+        <div class="gal" id="gal"></div>
+        <div class="gal-more"><button class="btn btn-ghost" id="gal-more" type="button">Ver mais fotos</button></div>
+        <div class="gal-cta"><a class="btn btn-ghost" href="https://www.instagram.com/tortasdaveraa/" target="_blank" rel="noopener" data-ig>Ver mais no Instagram<span class="sr-only"> (abre em nova aba)</span></a></div>
+      </div>
+    </section>
+
+    <section class="blk alt" id="sobre" aria-labelledby="sobre-h">
+      <div class="wrap about2">
+        <figure class="frame" style="margin:0"><div class="ph"><img src="img/vera.webp" alt="Vera na cozinha da Tortas da Vera, de dólmã branco, segurando um fouet rosa" loading="lazy" width="1100" height="1297"><figcaption>a Vera</figcaption></div><span class="stk">feito com amor</span></figure>
+        <div class="stack" style="gap:18px;min-width:0">
+          <p class="eyebrow">Quem faz</p>
+          <h2 id="sobre-h">Uma cozinha, uma confeiteira e <em>muito glacê</em></h2>
+          <p class="quote-wall">“Doce é fazer parte dos seus melhores momentos.”</p>
+          <p>Na Tortas da Vera, cada encomenda é feita sob medida para a sua festa: a massa, os recheios, as cores do tema e o nome na torta.</p>
+          <p class="muted">Por isso a agenda tem um limite por dia. A Vera prefere fazer menos encomendas e caprichar em cada uma.</p>
+          <div class="vals"><div><b>Sob encomenda</b><span>Nada sai de prateleira</span></div><div><b>Do seu jeito</b><span>Tema, cores e nome na torta</span></div><div><b>Tele-entrega</b><span>Em Caxias do Sul</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="blk white" id="como-pedir" aria-labelledby="pedir-h">
+      <div class="wrap">
+        <div class="blk-head"><p class="eyebrow">Como pedir</p><h2 id="pedir-h">Informações de <em>encomenda</em></h2></div>
+        <div class="info" id="info-pedir"></div>
+        <div class="faq"><div class="faq-col"><details><summary>Com quanta antecedência preciso pedir?</summary><p id="faq-antec">Pelo menos 3 dias. Tortas de andar pedem 7 dias. As datas já lotadas não aparecem no calendário do pedido.</p></details><details><summary>Como é calculado o valor da torta?</summary><p>Pelo peso. O kg custa R$ 60 com recheios tradicionais, R$ 65 com especiais e R$ 73 com premium. Papel de arroz custa R$ 16 e topper a partir de R$ 22. No “Monte sua torta” o valor estimado já aparece.</p></details><details><summary>Posso mandar uma foto de referência?</summary><p>Pode e deve. Depois de enviar o pedido, mande a foto na mesma conversa do WhatsApp.</p></details></div><div class="faq-col"><details><summary>Vocês entregam?</summary><p>Sim, fazemos tele-entrega em Caxias do Sul. A taxa depende do bairro e aparece estimada no pedido. Também dá para retirar.</p></details><details><summary>Como faço o pagamento?</summary><p>50% do valor é pago na hora do pedido, por Pix ou cartão (Elo, Visa, Mastercard). O restante é pago na entrega ou na retirada.</p></details></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <svg class="foot-wave" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40V18c40 0 40-18 80-18s40 18 80 18 40-18 80-18 40 18 80 18 40-18 80-18 40 18 80 18 40-18 80-18 40 18 80 18 40-18 80-18 40 18 80 18 40-18 80-18 40 18 80 18 40-18 80-18 40 18 80 18 40-18 80-18 40 18 80 18 40-18 80-18 40 18 80 18 40-18 80-18 40 18 80 18v22z"/></svg>
+    <div class="wrap">
+      <div class="foot-cta"><div><p class="eyebrow">Encomendas abertas</p><h2>Tem festa chegando?</h2><p>Monte a torta em poucos passos e mande o pedido pronto para a Vera.</p></div><div class="actions"><a class="btn btn-primary" href="#monte">Monte sua torta</a><a class="btn btn-ghost" id="foot-wa" href="#" target="_blank" rel="noopener">WhatsApp<span class="sr-only"> (abre em nova aba)</span></a></div></div>
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <img src="img/logo-redondo.png" alt="Tortas da Vera" width="120" height="120" loading="lazy">
+          <p class="foot-quote">“Doce é fazer parte dos seus melhores momentos.”</p>
+          <p class="small">Tortas decoradas, ovos de colher e docinhos sob encomenda em Caxias do Sul.</p>
+        </div>
+        <nav class="foot-col" aria-label="Rodapé"><h3>Navegue</h3><a href="#vitrine3d">Vitrine</a><a href="#catalogo">Cardápio</a><a href="#recheios">Recheios e valores</a><a href="#monte">Monte sua torta</a><a href="#galeria">Galeria</a><a href="#sobre">A Vera</a></nav>
+        <div class="foot-col"><h3>Fale com a Vera</h3><div class="foot-contact" id="foot-cols"></div></div>
+        <div class="foot-col"><h3>Pagamento</h3><p class="small">50% do valor no pedido, o restante na entrega ou retirada.</p><p class="foot-pay"><span>Pix</span><span>Elo</span><span>Visa</span><span>Mastercard</span></p></div>
+      </div>
+      <div class="foot-bottom"><small>© 2026 Tortas da Vera · Bairro Cidade Nova, Caxias do Sul, RS</small><small>Site feito por <a class="dev" href="https://devbossle.com.br" target="_blank" rel="noopener">devBossle<span class="sr-only"> (abre em nova aba)</span></a></small><a class="totop" href="#topo">Voltar ao topo ↑</a></div>
+    </div>
+  </footer>
+  <a class="fab" id="fab" href="#" target="_blank" rel="noopener"></a>
+</div>
+
