@@ -974,6 +974,11 @@ body{overflow-x:clip}
 
 .faq-col{display:grid;gap:10px;align-content:start;min-width:0}
 
+/* iOS: overflow so recorta filhos posicionados se o contêiner for posicionado */
+.vswipe,.vit,.marquee,.hero2,.blk,#site{position:relative}
+.vswipe{isolation:isolate}
+.demobar small a{color:#ffc9d4;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+
 /* ====== PAINEL v2: mesma marca, foco em leitura rápida ====== */
 .logo-mark{background:#fff;border:1px solid var(--linha)}
 .logo-mark img{width:30px;height:auto}
