@@ -4,7 +4,7 @@
 
 Modelo funcional do site e do painel da Tortas da Vera, doceria da Vera no bairro Cidade Nova, em Caxias do Sul (RS).
 
-- **Site da cliente:** vitrine, cardápio com o Cardápio 2026 da Vera, "Monte sua torta" com prévia da torta e valor estimado, galeria e pedido pelo WhatsApp.
+- **Site da cliente:** vitrine, cardápio com o Cardápio 2027 da Vera, "Monte sua torta" com prévia da torta e valor estimado, galeria e pedido pelo WhatsApp.
 - **Painel da Vera:** início com o que fazer agora, pedidos em lista ou quadro, orçamentos em PDF e imagem, caixa, agenda, clientes, catálogo e rotas de entrega com mapa real de Caxias do Sul.
 
 O guia completo de cada funcionalidade está em [`funcionalidades.html`](funcionalidades.html).
@@ -37,7 +37,7 @@ Precisa de internet só para as fontes do Google.
 | `img/` | Fotos tratadas, logo e mapa de Caxias do Sul |
 | `src/base.html` | Base do site e do painel (estrutura, estilos e lógica principal) |
 | `src/site_body.html`, `src/site.css`, `src/site.js` | Site da cliente: abertura, vitrine, cardápio, galeria, rodapé |
-| `src/menu.js` | Cardápio 2026: recheios por categoria, preço por kg, adicionais e valor estimado |
+| `src/menu.js` | Cardápio 2027: recheios por categoria, preço por kg, adicionais e valor estimado |
 | `src/cake.js` | Prévia da torta montada (corte com as camadas) |
 | `src/nav.js`, `src/anim.js` | Menu do topo e animações |
 | `src/admin.css`, `src/admin2.js` | Painel: layout para celular, iPad e PC, início, pedidos em quadro |
@@ -62,7 +62,7 @@ O `index.html` é regerado com a faixa de modelo de teste e o link para o guia. 
 | O quê | Regra |
 | --- | --- |
 | Valor estimado da torta | kg × preço do kg do recheio mais especial + adicionais |
-| Preço do kg | Tradicionais R$ 60 · Especiais R$ 65 · Premium R$ 73 · Torta fria R$ 65 |
+| Preço do kg | Tradicionais R$ 66 · Especiais R$ 72 · Premium R$ 73 · Torta fria R$ 72 |
 | Adicionais | Papel de arroz R$ 16 · Topper a partir de R$ 22 |
 | Sinal | 50% do valor, na hora do pedido |
 | Taxa de tele-entrega | R$ 6 + R$ 1,80 por km até o bairro (mínimo R$ 8) |

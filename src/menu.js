@@ -1,10 +1,10 @@
 
-/* ================= CARDÁPIO 2026 da Vera (valores reais) ================= */
-const TIERS={trad:{label:'Tradicionais',kg:60},esp:{label:'Especiais',kg:65},prem:{label:'Premium',kg:73}};
+/* ================= CARDÁPIO 2027 da Vera (valores reais) ================= */
+const TIERS={trad:{label:'Tradicionais',kg:66},esp:{label:'Especiais',kg:72},prem:{label:'Premium',kg:73}};
 const RECHEIOS={trad:['Amendoim','Brigadeiro','Beijinho','Branquinho','Café','Churros','Dois amores','Maracujá','Ninho','Prestígio'],
   esp:['Abacaxi com coco','Bombom','Brigadeiro de nozes','Creme de avelã','Doce de leite','Frutas','Geleia de ameixa','Geleia de morango','Ninho trufado','Pêssego','Quatro leites'],
   prem:['Marta Rocha','Morango moreno','Morango branco','Nutella','Nozes crocantes','Seda']};
-const TORTA_FRIA_KG=65;
+const TORTA_FRIA_KG=72;
 const EXTRA_PRICE={'Papel de arroz':16,'Topper':22};
 const tierOf=r=>Object.keys(RECHEIOS).find(t=>RECHEIOS[t].includes(r));
 (function applyMenu(){

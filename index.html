@@ -1314,7 +1314,7 @@ body.fab-hide .afab,body.fab-hide .fabmenu{transform:translateY(120px);opacity:0
 
     <section class="blk menu-sec" id="recheios" aria-labelledby="rec-h">
       <div class="wrap">
-        <div class="blk-head"><p class="eyebrow">Cardápio 2026</p><h2 id="rec-h">Recheios e <em>valores</em></h2><p class="muted">As tortas são vendidas por kg. O valor segue a categoria do recheio.</p></div>
+        <div class="blk-head"><p class="eyebrow">Cardápio 2027</p><h2 id="rec-h">Recheios e <em>valores</em></h2><p class="muted">As tortas são vendidas por kg. O valor segue a categoria do recheio.</p></div>
         <div class="menu-cards" id="menu-cards"></div>
       </div>
     </section>
@@ -1354,7 +1354,7 @@ body.fab-hide .afab,body.fab-hide .fabmenu{transform:translateY(120px);opacity:0
       <div class="wrap">
         <div class="blk-head"><p class="eyebrow">Como pedir</p><h2 id="pedir-h">Informações de <em>encomenda</em></h2></div>
         <div class="info" id="info-pedir"></div>
-        <div class="faq"><div class="faq-col"><details><summary>Com quanta antecedência preciso pedir?</summary><p id="faq-antec">Pelo menos 3 dias. Tortas de andar pedem 7 dias. As datas já lotadas não aparecem no calendário do pedido.</p></details><details><summary>Como é calculado o valor da torta?</summary><p>Pelo peso. O kg custa R$ 60 com recheios tradicionais, R$ 65 com especiais e R$ 73 com premium. Papel de arroz custa R$ 16 e topper a partir de R$ 22. No “Monte sua torta” o valor estimado já aparece.</p></details><details><summary>Posso mandar uma foto de referência?</summary><p>Pode e deve. Depois de enviar o pedido, mande a foto na mesma conversa do WhatsApp.</p></details></div><div class="faq-col"><details><summary>Vocês entregam?</summary><p>Sim, fazemos tele-entrega em Caxias do Sul. A taxa depende do bairro e aparece estimada no pedido. Também dá para retirar.</p></details><details><summary>Como faço o pagamento?</summary><p>50% do valor é pago na hora do pedido, por Pix ou cartão (Elo, Visa, Mastercard). O restante é pago na entrega ou na retirada.</p></details></div></div>
+        <div class="faq"><div class="faq-col"><details><summary>Com quanta antecedência preciso pedir?</summary><p id="faq-antec">Pelo menos 3 dias. Tortas de andar pedem 7 dias. As datas já lotadas não aparecem no calendário do pedido.</p></details><details><summary>Como é calculado o valor da torta?</summary><p>Pelo peso. O kg custa R$ 66 com recheios tradicionais, R$ 72 com especiais e R$ 73 com premium. Papel de arroz custa R$ 16 e topper a partir de R$ 22. No “Monte sua torta” o valor estimado já aparece.</p></details><details><summary>Posso mandar uma foto de referência?</summary><p>Pode e deve. Depois de enviar o pedido, mande a foto na mesma conversa do WhatsApp.</p></details></div><div class="faq-col"><details><summary>Vocês entregam?</summary><p>Sim, fazemos tele-entrega em Caxias do Sul. A taxa depende do bairro e aparece estimada no pedido. Também dá para retirar.</p></details><details><summary>Como faço o pagamento?</summary><p>50% do valor é pago na hora do pedido, por Pix ou cartão (Elo, Visa, Mastercard). O restante é pago na entrega ou na retirada.</p></details></div></div>
       </div>
     </section>
   </main>
@@ -2526,7 +2526,7 @@ function ringInfo(first){const i=front();const p=ring.items[i];if(!p)return;
   const tags=[p.perKg?'Vendida por kg':'',p.cake?'Tema e nome do seu jeito':'',p.id==='andar'?'Casamentos e 15 anos':'',p.style?'Estilo da Torta decorada':''].filter(Boolean);
   box.innerHTML=`<p class="eyebrow">Na vitrine · ${i+1} de ${ring.items.length}</p><h3>${esc(p.name)}</h3><p class="vdesc">${esc(p.desc||'')}</p>
     <ul class="vtags">${tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
-    <div class="vprice"><small>${p.perKg?'a partir de':'valor'}</small><b>${esc(priceText(p))}</b>${p.perKg?`<span>tradicional · especiais R$ 65 · premium R$ 73</span>`:''}</div>
+    <div class="vprice"><small>${p.perKg?'a partir de':'valor'}</small><b>${esc(priceText(p))}</b>${p.perKg?`<span>tradicional · especiais R$ ${TIERS.esp.kg} · premium R$ ${TIERS.prem.kg}</span>`:''}</div>
     <div class="actions">${p.configurable?`<button class="btn btn-primary" data-order="${p.id}">Montar esta torta</button>`:''}<a class="btn btn-ghost" target="_blank" rel="noopener" href="${waVera('Olá, Vera! Vi no site e quero saber sobre: '+p.name)}">${ic('chat')}Perguntar${NEWTAB}</a></div>`;
   if(!first&&!RM&&box.animate)box.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:380,easing:'cubic-bezier(.2,.8,.2,1)'});
   document.querySelectorAll('#v3d-thumbs button').forEach((b,k)=>b.setAttribute('aria-pressed',k===i));
@@ -2574,12 +2574,12 @@ renderGal();
 /* esconde o botão flutuante enquanto o configurador está na tela (não cobre o "Continuar") */
 try{new IntersectionObserver(es=>{es.forEach(e=>$('#fab').classList.toggle('off',e.isIntersecting))},{threshold:.15}).observe($('#monte'))}catch(e){}
 
-/* ================= CARDÁPIO 2026 da Vera (valores reais) ================= */
-const TIERS={trad:{label:'Tradicionais',kg:60},esp:{label:'Especiais',kg:65},prem:{label:'Premium',kg:73}};
+/* ================= CARDÁPIO 2027 da Vera (valores reais) ================= */
+const TIERS={trad:{label:'Tradicionais',kg:66},esp:{label:'Especiais',kg:72},prem:{label:'Premium',kg:73}};
 const RECHEIOS={trad:['Amendoim','Brigadeiro','Beijinho','Branquinho','Café','Churros','Dois amores','Maracujá','Ninho','Prestígio'],
   esp:['Abacaxi com coco','Bombom','Brigadeiro de nozes','Creme de avelã','Doce de leite','Frutas','Geleia de ameixa','Geleia de morango','Ninho trufado','Pêssego','Quatro leites'],
   prem:['Marta Rocha','Morango moreno','Morango branco','Nutella','Nozes crocantes','Seda']};
-const TORTA_FRIA_KG=65;
+const TORTA_FRIA_KG=72;
 const EXTRA_PRICE={'Papel de arroz':16,'Topper':22};
 const tierOf=r=>Object.keys(RECHEIOS).find(t=>RECHEIOS[t].includes(r));
 (function applyMenu(){
