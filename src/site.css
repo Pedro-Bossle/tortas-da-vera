@@ -541,3 +541,4 @@ body{overflow-x:clip}
 .vswipe,.vit,.marquee,.hero2,.blk,#site{position:relative}
 .vswipe{isolation:isolate}
 .demobar small a{color:#ffc9d4;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.about2 .quote-wall{font-size:clamp(1.35rem,2.6vw,1.75rem);margin-top:4px}
