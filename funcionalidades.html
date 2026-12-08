@@ -179,8 +179,8 @@ python3 -m http.server 8080
         <div class="feat split" id="s-cardapio">
           <div class="txt">
             <h3>Cardápio e recheios</h3>
-            <p>O cardápio tem filtro por categoria. As tortas mostram o preço por kg. Ovos, docinhos, cone, alfajor e presentes aparecem como <i>Sob consulta</i> e o botão abre o WhatsApp com a pergunta pronta.</p>
-            <p>A seção <b>Recheios e valores</b> segue o Cardápio 2027 da Vera: tradicionais R$ 66/kg, especiais R$ 72/kg, premium R$ 73/kg, torta fria R$ 72/kg, papel de arroz R$ 16 e topper a partir de R$ 22. No celular cada categoria fica numa sanfona.</p>
+            <p>O cardápio tem filtro por categoria. As tortas mostram o preço por kg e os docinhos o preço por cento. Ovos, cone, alfajor e presentes aparecem como <i>Sob consulta</i> e o botão abre o WhatsApp com a pergunta pronta.</p>
+            <p>A seção <b>Recheios e valores</b> segue o Cardápio 2027 da Vera: tradicionais R$ 66/kg, especiais R$ 72/kg, premium R$ 80/kg, torta fria R$ 72/kg, papel de arroz R$ 16 e topper a partir de R$ 22. No celular cada categoria fica numa sanfona.</p>
           </div>
           <figure class="shot"><img src="docs/capturas/site-recheios.webp" alt="Cartões de recheios tradicionais, especiais e premium com o valor do kg" loading="lazy" width="1280" height="800"><figcaption>Recheios e valores</figcaption></figure>
         </div>
@@ -306,9 +306,10 @@ python3 -m http.server 8080
         <div class="table-wrap"><table>
           <thead><tr><th>O quê</th><th>Como é calculado</th><th>Exemplo</th></tr></thead>
           <tbody>
-            <tr><td>Valor estimado da torta</td><td>kg × preço do kg do recheio mais especial escolhido + adicionais</td><td class="num">2 kg × R$ 73 + topper R$ 22 = R$ 168</td></tr>
-            <tr><td>Preço do kg</td><td>Tradicionais R$ 66 · Especiais R$ 72 · Premium R$ 73</td><td class="num">Brigadeiro + Nutella → R$ 73</td></tr>
-            <tr><td>Sinal</td><td>50% do valor, pago na hora do pedido</td><td class="num">R$ 168 → sinal R$ 84</td></tr>
+            <tr><td>Valor estimado da torta</td><td>kg × preço do kg do recheio mais especial escolhido + adicionais</td><td class="num">2 kg × R$ 80 + topper R$ 22 = R$ 182</td></tr>
+            <tr><td>Docinhos</td><td>Pelo cento: R$ 150 os sabores tradicionais, R$ 160 churros ou ninho com Nutella, R$ 200 nozes com chocolate branco. Com sabores de preços diferentes, vale a média</td><td class="num">1 cento brigadeiro + ninho com Nutella → R$ 155</td></tr>
+            <tr><td>Preço do kg</td><td>Tradicionais R$ 66 · Especiais R$ 72 · Premium R$ 80</td><td class="num">Brigadeiro + Nutella → R$ 80</td></tr>
+            <tr><td>Sinal</td><td>50% do valor, pago na hora do pedido</td><td class="num">R$ 182 → sinal R$ 91</td></tr>
             <tr><td>Taxa de tele-entrega</td><td>R$ 6 + R$ 1,80 por km do ponto de saída até o bairro (mínimo R$ 8)</td><td class="num">5 km → R$ 15</td></tr>
             <tr><td>Distância</td><td>Linha reta entre os pontos × 1,35, para aproximar o trajeto pelas ruas</td><td class="num">3,7 km reta → 5 km</td></tr>
             <tr><td>Hora de chegada</td><td>Média de 26 km/h, mais 7 minutos em cada parada</td><td class="num">Saída 9h30, 6,5 km → 9h45</td></tr>
@@ -316,7 +317,7 @@ python3 -m http.server 8080
             <tr><td>Saída sugerida</td><td>Horário da primeira entrega menos o tempo de ida e 15 minutos de folga</td><td class="num">Entrega 10h → sai 9h30</td></tr>
           </tbody>
         </table></div>
-        <p class="muted">Os produtos sem preço no cardápio (ovos, docinhos, cone, alfajor e presentes) não têm valor estimado: a Vera passa o valor no orçamento.</p>
+        <p class="muted">Os produtos sem preço no cardápio (ovos, cone, alfajor e presentes) não têm valor estimado: a Vera passa o valor no orçamento.</p>
       </section>
 
       <section class="part" id="limites" aria-labelledby="limites-h">

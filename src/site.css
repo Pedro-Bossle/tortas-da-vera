@@ -542,3 +542,8 @@ body{overflow-x:clip}
 .vswipe{isolation:isolate}
 .demobar small a{color:#ffc9d4;font-weight:700;text-decoration:underline;text-underline-offset:2px}
 .about2 .quote-wall{font-size:clamp(1.35rem,2.6vw,1.75rem);margin-top:4px}
+/* docinhos no cardápio */
+.m-doce{background:#fff2f6}
+.m-doce dl{margin-top:2px}.m-doce .dl-h{font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--choque-700);border:0;padding:0}
+.m-doce dl div dt{font-weight:600}.m-doce dd{white-space:nowrap}
+@media (min-width:980px){.m-doce{grid-column:span 2}.m-add{grid-column:span 3}.m-add dl{grid-template-columns:1fr 1fr;column-gap:28px}}
