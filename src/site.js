@@ -129,7 +129,7 @@ function ringInfo(first){const i=front();const p=ring.items[i];if(!p)return;
   const tags=[p.perKg?'Vendida por kg':'',p.cake?'Tema e nome do seu jeito':'',p.id==='andar'?'Casamentos e 15 anos':'',p.style?'Estilo da Torta decorada':''].filter(Boolean);
   box.innerHTML=`<p class="eyebrow">Na vitrine · ${i+1} de ${ring.items.length}</p><h3>${esc(p.name)}</h3><p class="vdesc">${esc(p.desc||'')}</p>
     <ul class="vtags">${tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
-    <div class="vprice"><small>${p.perKg?'a partir de':'valor'}</small><b>${esc(priceText(p))}</b>${p.perKg?`<span>tradicional · especiais R$ 65 · premium R$ 73</span>`:''}</div>
+    <div class="vprice"><small>${p.perKg?'a partir de':'valor'}</small><b>${esc(priceText(p))}</b>${p.perKg?`<span>tradicional · especiais R$ ${TIERS.esp.kg} · premium R$ ${TIERS.prem.kg}</span>`:''}</div>
     <div class="actions">${p.configurable?`<button class="btn btn-primary" data-order="${p.id}">Montar esta torta</button>`:''}<a class="btn btn-ghost" target="_blank" rel="noopener" href="${waVera('Olá, Vera! Vi no site e quero saber sobre: '+p.name)}">${ic('chat')}Perguntar${NEWTAB}</a></div>`;
   if(!first&&!RM&&box.animate)box.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:380,easing:'cubic-bezier(.2,.8,.2,1)'});
   document.querySelectorAll('#v3d-thumbs button').forEach((b,k)=>b.setAttribute('aria-pressed',k===i));
